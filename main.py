@@ -15,14 +15,14 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 
 import makefun_bot  # noqa: E402
 
-STAKE_LAMPORTS = 60_000_000       # 0.06 SOL paper per entry
+STAKE_LAMPORTS = 70_000_000       # 0.07 SOL paper per entry (fewer, confirmed entries)
 MIN_BUY_LAMPORTS = 10_000_000     # skip dust-sized fills
 CONFIRM_BATCHES = 2               # must qualify twice before buying
 MIN_TRADES = 15                   # demand must repeat, not spike once
 MIN_REAL_QUOTE = 2_000_000_000    # at least 2 real SOL in the curve
 MIN_LIFT_BPS = 12_500             # price at least 1.25x creation price
 MAX_AGE_SLOTS = 6_000             # only chase fresh momentum
-TAKE_PROFIT_BPS = 18_000          # sell at 1.8x entry price
+TAKE_PROFIT_BPS = 19_000          # sell at 1.9x entry price
 STOP_LOSS_BPS = 6_500             # sell at 0.65x entry price
 MAX_HOLD_SLOTS = 15_000           # time stop frees the slot
 MAX_SLIPPAGE_BPS = 1_500
